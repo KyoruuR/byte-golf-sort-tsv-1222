@@ -1,6 +1,6 @@
 f=require('fs')
 q=f.globSync('/input/*')[0]
-r=(''+f.readFileSync(q)).split(`
+r=(f.readFileSync(q)+'').split(`
 `)
 r.pop()
 k=x=>x.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))
